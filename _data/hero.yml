@@ -7,13 +7,14 @@
 #   vast: true   de foto blijft staan tot je hem zelf weer wisselt
 #   vast: false  na een week kiest tools/roteer-hero.py willekeurig een andere
 
-bestand:      "2024-09-06-img6325.webp"
-ingesteld_op: "2026-11-14"
+bestand:      "2023-07-26-img2855.webp"
+ingesteld_op: "2026-11-21"
 bron:         "automatisch"
 vast:         false
 
 # Laatst getoond, nieuwste eerst — wordt gebruikt om herhaling te voorkomen.
 geschiedenis:
+  - "2023-07-26-img2855.webp"
   - "2024-09-06-img6325.webp"
   - "2026-05-01-img3025.webp"
   - "2021-07-11-img0700.webp"
@@ -21,4 +22,3 @@ geschiedenis:
   - "2023-07-26-img2862.webp"
   - "2025-08-10-img6886.webp"
   - "2026-05-01-img2971.webp"
-  - "2025-08-08-img0545.webp"
