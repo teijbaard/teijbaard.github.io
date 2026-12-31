@@ -135,7 +135,7 @@ permalink: /privacy/
       <li><strong>iCloud van Apple</strong> — hier staat een versleutelde kopie van onze back-ups.</li>
       <li><strong>Cloudflare Turnstile</strong> — controleert op de contactpagina of het formulier door een mens wordt ingevuld en niet door een spamrobot. Cloudflare ziet daarbij je IP-adres en een paar browsergegevens. Die gegevens worden niet gebruikt voor advertenties of profielen.</li>
       <li><strong>Umami op onze eigen server</strong> — de bezoekstatistieken hierboven. Geen externe partij, geen cookies.</li>
-      <li><strong>GitHub Pages</strong> — hostingplatform van deze website (Microsoft/GitHub). Er worden geen persoonsgegevens opgeslagen door GitHub Pages.</li>
+      <li><strong>TransIP</strong> — hier huren we de server waar deze website op staat. Die legt je IP-adres, het tijdstip en de opgevraagde pagina vast, om storingen en misbruik op te sporen. Adressen die de server aanvallen, melden we bij AbuseIPDB.</li>
       <li><strong>YouTube &amp; Instagram</strong> — externe platforms met eigen privacybeleid. Door die links te volgen verlaat je onze website.</li>
     </ul>
 
