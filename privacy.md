@@ -65,7 +65,7 @@ permalink: /privacy/
 <div class="container">
   <div class="privacy-body">
 
-    <span class="privacy-meta">Laatste update: september 2026</span>
+    <span class="privacy-meta">Laatste update: december 2026</span>
 
     <h2>Wie zijn wij?</h2>
     <p>
@@ -119,8 +119,9 @@ permalink: /privacy/
 
     <h2>Hoe lang bewaren we je gegevens?</h2>
     <p>
-      Berichten worden bewaard zolang dat nodig is voor de afhandeling van je vraag.
-      Daarna worden ze verwijderd. Je kunt altijd vragen om verwijdering via het contactformulier.
+      Uiterlijk een jaar nadat we je bericht hebben afgehandeld, verwijderen we het.
+      In versleutelde back-ups kan het daarna nog ongeveer een jaar staan.
+      Je kunt altijd vragen om je bericht eerder te verwijderen, via het contactformulier.
     </p>
     <p>
       De bezoekcijfers bevatten geen persoonsgegevens en bewaren we zolang ze nuttig zijn.
@@ -129,7 +130,9 @@ permalink: /privacy/
     <h2>Verwerkers en derde partijen</h2>
     <p>We maken gebruik van de volgende diensten:</p>
     <ul>
-      <li><strong>n8n op onze eigen server</strong> — verwerkt inkomende formulierberichten en stuurt ze door naar ons e-mailadres. Je bericht gaat dus niet langs een externe verwerker.</li>
+      <li><strong>n8n op onze eigen server</strong> — verwerkt inkomende formulierberichten. We lezen en bewaren ze op diezelfde server.</li>
+      <li><strong>Notion</strong> — een extern bedrijf in de Verenigde Staten. Tijdelijk staat daar ook een kopie van je bericht.</li>
+      <li><strong>iCloud van Apple</strong> — hier staat een versleutelde kopie van onze back-ups.</li>
       <li><strong>Cloudflare Turnstile</strong> — controleert op de contactpagina of het formulier door een mens wordt ingevuld en niet door een spamrobot. Cloudflare ziet daarbij je IP-adres en een paar browsergegevens. Die gegevens worden niet gebruikt voor advertenties of profielen.</li>
       <li><strong>Umami op onze eigen server</strong> — de bezoekstatistieken hierboven. Geen externe partij, geen cookies.</li>
       <li><strong>GitHub Pages</strong> — hostingplatform van deze website (Microsoft/GitHub). Er worden geen persoonsgegevens opgeslagen door GitHub Pages.</li>
