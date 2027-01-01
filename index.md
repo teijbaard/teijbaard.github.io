@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Home"
-description: "Ik ben Tijmen (8) en gek op treinen! Volg mijn avonturen langs stoomtreinen, ICE en goederentreinen."
+description: "Ik ben Tijmen ({{ site.leeftijd }}) en gek op treinen! Volg mijn avonturen langs stoomtreinen, ICE en goederentreinen."
 ---
 
 <style>
@@ -292,6 +292,64 @@ description: "Ik ben Tijmen (8) en gek op treinen! Volg mijn avonturen langs sto
   }
 
   /* =====================================================
+     SPOTCONVERTER
+     ===================================================== */
+  .spot-section {
+    padding: 5rem 0;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+  }
+
+  .spot-inner {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .spot-text h2 {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: var(--text);
+    margin-bottom: 1rem;
+  }
+  .spot-text p {
+    color: var(--text-muted);
+    font-size: 1.025rem;
+  }
+  .spot-text .btn { margin-top: 0.75rem; }
+
+  .spot-voorbeeld {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+  }
+  .spot-kop {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 0.4rem;
+  }
+  .spot-bericht {
+    background: var(--forest-light);
+    border-radius: var(--radius) var(--radius) var(--radius) 2px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .spot-tijden { list-style: none; }
+  .spot-tijden li {
+    display: flex;
+    gap: 1rem;
+    padding: 0.55rem 0;
+    border-top: 1px solid var(--border);
+  }
+  .spot-tijden b {
+    width: 4rem;
+    flex-shrink: 0;
+    color: var(--rust);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* =====================================================
      WELCOME
      ===================================================== */
   .welcome-section {
@@ -466,6 +524,8 @@ description: "Ik ben Tijmen (8) en gek op treinen! Volg mijn avonturen langs sto
     .hero-visual   { order: -1; }
     .hero-logo     { height: 180px; }
     .video-inner   { grid-template-columns: 1fr; gap: 2rem; }
+    .spot-inner    { grid-template-columns: 1fr; gap: 2rem; }
+    .spot-text     { order: -1; }
     .instagram-card { grid-template-columns: 1fr; }
     .ig-big-icon   { display: none; }
     .number-item   { padding: 0.75rem 1.25rem; }
@@ -503,7 +563,7 @@ description: "Ik ben Tijmen (8) en gek op treinen! Volg mijn avonturen langs sto
   <div class="container">
     <div class="hero-inner">
       <div class="hero-text">
-        <span class="label">Junior treinspotter · 8 jaar</span>
+        <span class="label">Junior treinspotter · {{ site.leeftijd }} jaar</span>
         <h1 class="hero-title">Op avontuur<br>langs de <em>rails</em></h1>
         <p class="hero-lead">
           Ik ben Tijmen en ik spot treinen van Nederland tot Duitsland.
@@ -542,7 +602,7 @@ description: "Ik ben Tijmen (8) en gek op treinen! Volg mijn avonturen langs sto
   <div class="container">
     <div class="numbers-inner">
       <div class="number-item">
-        <span class="number-value">8</span>
+        <span class="number-value">{{ site.leeftijd }}</span>
         <span class="number-label">Jaar oud</span>
       </div>
       <div class="number-item">
@@ -644,6 +704,35 @@ description: "Ik ben Tijmen (8) en gek op treinen! Volg mijn avonturen langs sto
   }, { once: true });
 </script>
 {%- endif %}
+
+<!-- SPOTCONVERTER -->
+{%- comment -%} Het voorbeeld is dat van de knop 'Voorbeeld' in de app zelf. {%- endcomment -%}
+<section class="spot-section">
+  <div class="container">
+    <div class="spot-inner">
+      <div class="spot-voorbeeld">
+        <p class="spot-kop">Dit staat in de groepsapp</p>
+        <p class="spot-bericht">13:07 Bh ri Asd RFO 193 150 met keteltrein</p>
+        <p class="spot-kop">Dit maakt SpotConverter ervan</p>
+        <ul class="spot-tijden">
+          <li><b>13:07</b> Gespot in Bad Bentheim</li>
+          <li><b>± 14:15</b> Deventer</li>
+          <li><b>± 15:15</b> Amersfoort Centraal</li>
+          <li><b>± 15:55</b> Amsterdam Centraal</li>
+        </ul>
+      </div>
+      <div class="spot-text">
+        <span class="label">SpotConverter</span>
+        <h2>Hoe laat komt<br>die trein langs?</h2>
+        <p>
+          Plak een spotbericht uit WhatsApp en je ziet de route van de goederentrein
+          en hoe laat hij ongeveer op jouw station is. Gratis en zonder account.
+        </p>
+        <a href="{{ site.spotconverter }}" class="btn btn-primary">Open SpotConverter</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- WELCOME -->
 <section class="welcome-section">

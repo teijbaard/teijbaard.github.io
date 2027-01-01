@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Over Tijmen"
-description: "Leer Tijmen kennen: 8 jaar oud, junior treinspotter en expert op het gebied van de NS 1607, VSM 23076 en de ICE."
+description: "Leer Tijmen kennen: {{ site.leeftijd }} jaar oud, junior treinspotter en expert op het gebied van de NS 1607, VSM 23076 en de ICE."
 permalink: /over/
 ---
 
@@ -195,7 +195,7 @@ permalink: /over/
       <div>
         <span class="label">Junior treinspotter</span>
         <h1>Over <em>Tijmen</em></h1>
-        <p>8 jaar oud en zo gek op treinen dat hij er 's nachts van droomt.</p>
+        <p>{{ site.leeftijd }} jaar oud en zo gek op treinen dat hij er 's nachts van droomt.</p>
       </div>
       <img src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Tijmen op Stoom" class="over-hero-logo">
     </div>
@@ -224,7 +224,7 @@ permalink: /over/
       <blockquote>
         "Als een stoomlocomotief langskomt, voel je het in je buik. Dat is het vetste gevoel ter wereld!"
       </blockquote>
-      <cite>— Tijmen, 8 jaar</cite>
+      <cite>— Tijmen, {{ site.leeftijd }} jaar</cite>
     </div>
 
     <h2>Een bijzondere dag: 150 jaar Oosterspoorweg</h2>
@@ -290,7 +290,7 @@ permalink: /over/
 
     <h2>Fun facts</h2>
     <ul class="facts-list">
-      <li><span class="fi">🎂</span> 8 jaar oud en al meer gereisd dan de meeste volwassenen</li>
+      <li><span class="fi">🎂</span> {{ site.leeftijd }} jaar oud en al meer gereisd dan de meeste volwassenen</li>
       <li><span class="fi">📷</span> Filmt zelf zijn video's (met een beetje hulp van papa)</li>
       <li><span class="fi">🚉</span> Amsterdam Centraal is zijn favoriete station</li>
       <li><span class="fi">🏛️</span> Komt graag in het Spoorwegmuseum in Utrecht</li>

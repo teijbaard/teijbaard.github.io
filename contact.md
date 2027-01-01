@@ -310,7 +310,7 @@ permalink: /contact/
 
     <div class="parental-card">
       <p>
-        👨‍👩‍👦 <strong>Tijmen is 8 jaar oud.</strong> Dit platform wordt volledig beheerd door zijn ouders.
+        👨‍👩‍👦 <strong>Tijmen is {{ site.leeftijd }} jaar oud.</strong> Dit platform wordt volledig beheerd door zijn ouders.
         Alle communicatie verloopt via de ouders. Tijmen beantwoordt zelf geen berichten van onbekenden.
       </p>
     </div>

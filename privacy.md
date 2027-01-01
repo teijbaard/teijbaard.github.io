@@ -69,7 +69,7 @@ permalink: /privacy/
 
     <h2>Wie zijn wij?</h2>
     <p>
-      Tijmen op Stoom is een persoonlijk platform van Tijmen (8 jaar), beheerd door zijn ouders.
+      Tijmen op Stoom is een persoonlijk platform van Tijmen ({{ site.leeftijd }} jaar), beheerd door zijn ouders.
       Tijmen deelt hier zijn passie voor treinen: van stoomlocomotieven op de Veluwe tot ICE-treinen door Duitsland.
       Dit platform heeft geen commercieel doel.
     </p>
