@@ -1,5 +1,5 @@
 # Berekent Tijmens leeftijd bij elke build. De geboortedatum staat niet in deze
-# openbare repo: hij komt uit het GitHub-secret 'geboortedatum' (JJJJ-MM-DD), dat
+# openbare repo: hij komt uit het GitHub-secret GEBOORTEDATUM_TIJMEN (JJJJ-MM-DD), dat
 # deploy.yml naar _data/secrets.yml schrijft. Ontbreekt hij lokaal, dan toont de
 # site '?'; een productiebuild stopt met een fout.
 # De dagelijkse build in .github/workflows/deploy.yml zorgt dat de site op zijn
